@@ -1,0 +1,10 @@
+data/
+__pycache__/
+*.pyc
+.env
+qq_config.json
+botpy.log
+complex_path_smoke_result.txt
+MEMORY.md
+PENDING.md
+RECENT_CONTEXT.md

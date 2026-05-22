@@ -1,0 +1,9 @@
+{
+  "provider": "qq_official",
+  "app_id": "1904049896",
+  "app_secret": "your-app-secret",
+  "allowed_user_ids": ["123456789"],
+  "allowed_user_openids": [],
+  "bootstrap_first_user": true,
+  "reply_prefix": ""
+}

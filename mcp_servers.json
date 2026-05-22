@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "12306": {
+      "command": "npx.cmd",
+      "args": ["-y", "12306-mcp"]
+    },
+    "daily_hot": {
+      "command": "python",
+      "args": ["external_mcp/daily-hot-mcp/daily_hot_mcp/stdio_server.py"]
+    }
+  }
+}
